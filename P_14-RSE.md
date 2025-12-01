@@ -1,6 +1,6 @@
 ### Réemploi d’un ancien PC : un choix aligné avec la déontologie et la RSE
 
-L’utilisation d’un ancien PC portable pour assurer l’affichage dans le cadre du projet constitue un point positif du point de vue de la déontologie et de la Responsabilité Sociétale des Entreprises (RSE).
+L’utilisation d’un ancien PC portable pour assurer l’affichage de l'interface de message de la sonette dans le cadre du projet constitue un point positif du point de vue de la déontologie et de la RSE.
 
 En effet, ce choix s’inscrit dans une démarche de :
 
