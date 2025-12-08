@@ -24,6 +24,8 @@ Ce choix s'inscrit dans une démarche vertueuse de **sobriété numérique** et 
 #### 1. Impact Environnemental
 * **Réduction des déchets électroniques** : Limite la production d'*e-waste*.
 * **Optimisation des ressources déjà disponibles** : L'achat de neuf nécessite l'extraction de matières premières et une forte consommation d'énergie. Le projet valorise un équipement existant, épargnant ainsi ces ressources.
+<img alt="image" src="https://github.com/user-attachments/assets/ed9d6238-05e3-4b03-bfbb-482784364011" />
+
 * **Empreinte carbone réduite** : La phase de fabrication d'un appareil électronique représente la majeure partie de son impact environnemental (souvent **70 à 80%** du coût carbone total). Prolonger sa durée de vie est l’action la plus efficace.
 
 #### 2. Cohérence Éthique et RSE
