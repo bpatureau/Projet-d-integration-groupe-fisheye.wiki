@@ -47,5 +47,3 @@ Pour justifier et approfondir cette approche, vous pouvez vous appuyer sur les s
 3.  **Législation et Cadre Éthique :**
     * La **Loi anti-gaspillage pour une économie circulaire (AGEC)** en France, qui promeut le réemploi.
     * Les **normes ou référentiels de RSE** (ex: ISO 26000) mentionnant l'importance des achats durables.
-
-> En résumé, réutiliser un ancien PC portable est un choix **stratégique** qui va au-delà de la simple économie : il positionne le projet dans une **démarche d'excellence éthique et environnementale**, en totale adéquation avec les principes de la RSE et les impératifs des ODD.
